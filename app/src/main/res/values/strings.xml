@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">StudentDirectory</string>
+    <string name="student_list">Student List</string>
+    <string name="studentdirectory">StudentDirectory</string>
+    <string name="open_the_menu_to_view_students">Open the menu to view students</string>
+</resources>
